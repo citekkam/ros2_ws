@@ -1,0 +1,36 @@
+running egg_info
+creating ../../build/angle_visualition/angle_visualition.egg-info
+writing ../../build/angle_visualition/angle_visualition.egg-info/PKG-INFO
+writing dependency_links to ../../build/angle_visualition/angle_visualition.egg-info/dependency_links.txt
+writing entry points to ../../build/angle_visualition/angle_visualition.egg-info/entry_points.txt
+writing requirements to ../../build/angle_visualition/angle_visualition.egg-info/requires.txt
+writing top-level names to ../../build/angle_visualition/angle_visualition.egg-info/top_level.txt
+writing manifest file '../../build/angle_visualition/angle_visualition.egg-info/SOURCES.txt'
+reading manifest file '../../build/angle_visualition/angle_visualition.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/angle_visualition/angle_visualition.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build
+creating /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build/lib
+creating /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build/lib/angle_visualition
+copying angle_visualition/angle_visual.py -> /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build/lib/angle_visualition
+copying angle_visualition/__init__.py -> /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build/lib/angle_visualition
+running install
+running install_lib
+creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle_visualition
+copying /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build/lib/angle_visualition/angle_visual.py -> /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle_visualition
+copying /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build/lib/angle_visualition/__init__.py -> /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle_visualition
+byte-compiling /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle_visualition/angle_visual.py to angle_visual.cpython-312.pyc
+byte-compiling /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle_visualition/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/ament_index
+creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/ament_index/resource_index
+creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/ament_index/resource_index/packages
+copying resource/angle_visualition -> /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/ament_index/resource_index/packages
+copying package.xml -> /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition
+running install_egg_info
+Copying ../../build/angle_visualition/angle_visualition.egg-info to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle_visualition-0.0.0-py3.12.egg-info
+running install_scripts
+Installing angle_visual script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+writing list of installed files to '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/install.log'

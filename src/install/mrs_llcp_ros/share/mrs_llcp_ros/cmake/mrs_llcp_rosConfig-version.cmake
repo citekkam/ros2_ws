@@ -1,0 +1,1 @@
+/home/kamil/Documents/bakalarka/ros2_ws/src/build/mrs_llcp_ros/ament_cmake_core/mrs_llcp_rosConfig-version.cmake

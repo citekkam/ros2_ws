@@ -1,0 +1,40 @@
+[0.156s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros -- -j12 -l12
+[0.265s] [ 14%] [32mBuilding CXX object CMakeFiles/MrsLlcpRos_LlcpNode.dir/src/llcp_ros.cpp.o[0m
+[0.266s] [ 28%] [32mBuilding CXX object CMakeFiles/MrsLlcpRos_Llcp.dir/src/llcp_ros.cpp.o[0m
+[8.888s] [ 42%] [32m[1mLinking CXX shared library libMrsLlcpRos_Llcp.so[0m
+[8.981s] [ 57%] [32m[1mLinking CXX executable MrsLlcpRos_LlcpNode[0m
+[9.382s] [ 71%] Built target MrsLlcpRos_Llcp
+[9.417s] [100%] Built target MrsLlcpRos_LlcpNode
+[9.429s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros -- -j12 -l12
+[9.445s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros
+[9.454s] -- Install configuration: ""
+[9.455s] -- Execute custom install script
+[9.455s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/library_path.sh
+[9.456s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/library_path.dsv
+[9.456s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/mrs_llcp_ros/MrsLlcpRos_LlcpNode
+[9.456s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/launch/llcp_launch.py
+[9.457s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config/private/llcp.yaml
+[9.457s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/package_run_dependencies/mrs_llcp_ros
+[9.458s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/parent_prefix_path/mrs_llcp_ros
+[9.458s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/ament_prefix_path.sh
+[9.458s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/ament_prefix_path.dsv
+[9.458s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/path.sh
+[9.458s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/path.dsv
+[9.459s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.bash
+[9.459s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.sh
+[9.459s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.zsh
+[9.459s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.dsv
+[9.459s] -- Symlinking: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.dsv
+[9.469s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/packages/mrs_llcp_ros
+[9.470s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/rclcpp_components/mrs_llcp_ros
+[9.470s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_libraries-extras.cmake
+[9.470s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_targets-extras.cmake
+[9.471s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.471s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/mrs_llcp_rosConfig.cmake
+[9.471s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/mrs_llcp_rosConfig-version.cmake
+[9.471s] -- Up-to-date symlink: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.xml
+[9.472s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/libMrsLlcpRos_Llcp.so
+[9.480s] -- Set non-toolchain portion of runtime path of "/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/libMrsLlcpRos_Llcp.so" to ""
+[9.480s] -- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/export_mrs_llcp_rosExport.cmake
+[9.480s] -- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/export_mrs_llcp_rosExport-noconfig.cmake
+[9.483s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros

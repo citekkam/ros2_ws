@@ -1,0 +1,17 @@
+[1.399s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build --no-deps symlink_data
+[1.916s] running develop
+[2.137s] running egg_info
+[2.155s] writing angle_visualition.egg-info/PKG-INFO
+[2.156s] writing dependency_links to angle_visualition.egg-info/dependency_links.txt
+[2.156s] writing entry points to angle_visualition.egg-info/entry_points.txt
+[2.157s] writing requirements to angle_visualition.egg-info/requires.txt
+[2.157s] writing top-level names to angle_visualition.egg-info/top_level.txt
+[2.193s] reading manifest file 'angle_visualition.egg-info/SOURCES.txt'
+[2.196s] writing manifest file 'angle_visualition.egg-info/SOURCES.txt'
+[2.217s] running build_ext
+[2.217s] Creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle-visualition.egg-link (link to .)
+[2.219s] Installing angle_visual script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+[2.220s] 
+[2.220s] Installed /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition
+[2.220s] running symlink_data
+[2.317s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build --no-deps symlink_data

@@ -1,0 +1,83 @@
+[0.017s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros
+[0.147s] -- The C compiler identification is GNU 13.3.0
+[0.385s] -- The CXX compiler identification is GNU 13.3.0
+[0.415s] -- Detecting C compiler ABI info
+[0.746s] -- Detecting C compiler ABI info - done
+[0.796s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.796s] -- Detecting C compile features
+[0.798s] -- Detecting C compile features - done
+[0.840s] -- Detecting CXX compiler ABI info
+[1.300s] -- Detecting CXX compiler ABI info - done
+[1.319s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.320s] -- Detecting CXX compile features
+[1.320s] -- Detecting CXX compile features - done
+[1.328s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.680s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.052s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.092s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.136s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.185s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.382s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.391s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.573s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.626s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.686s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.859s] -- Found rclcpp_components: 28.1.11 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[2.944s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.977s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[3.016s] -- Found mrs_lib: 2.0.0 (/opt/ros/jazzy/share/mrs_lib/cmake)
+[3.300s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[3.303s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.303s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.624s] -- Found mrs_modules_msgs: 2.0.0 (/opt/ros/jazzy/share/mrs_modules_msgs/cmake)
+[3.685s] -- Found mrs_serial: 2.0.0 (/opt/ros/jazzy/share/mrs_serial/cmake)
+[3.890s] -- Configuring done (3.9s)
+[3.952s] -- Generating done (0.0s)
+[3.969s] -- Build files have been written to: /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros
+[3.990s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros
+[3.992s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros -- -j12 -l12
+[4.157s] [ 28%] [32mBuilding CXX object CMakeFiles/MrsLlcpRos_LlcpNode.dir/src/llcp_ros_node.cpp.o[0m
+[4.158s] [ 28%] [32mBuilding CXX object CMakeFiles/MrsLlcpRos_Llcp.dir/src/llcp_ros.cpp.o[0m
+[4.158s] [ 42%] [32mBuilding CXX object CMakeFiles/MrsLlcpRos_LlcpNode.dir/src/llcp_ros.cpp.o[0m
+[4.159s] [ 57%] [32mBuilding C object CMakeFiles/MrsLlcpRos_LlcpNode.dir/mrs_llcp/llcp.c.o[0m
+[4.160s] [ 71%] [32mBuilding C object CMakeFiles/MrsLlcpRos_Llcp.dir/mrs_llcp/llcp.c.o[0m
+[23.283s] [ 85%] [32m[1mLinking CXX shared library libMrsLlcpRos_Llcp.so[0m
+[23.684s] [100%] [32m[1mLinking CXX executable MrsLlcpRos_LlcpNode[0m
+[24.190s] [100%] Built target MrsLlcpRos_Llcp
+[24.582s] [100%] Built target MrsLlcpRos_LlcpNode
+[24.604s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros -- -j12 -l12
+[24.622s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros
+[24.638s] -- Install configuration: ""
+[24.639s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/library_path.sh
+[24.639s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/library_path.dsv
+[24.639s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/libMrsLlcpRos_Llcp.so
+[24.649s] -- Set non-toolchain portion of runtime path of "/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/libMrsLlcpRos_Llcp.so" to ""
+[24.650s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/mrs_llcp_ros/MrsLlcpRos_LlcpNode
+[24.659s] -- Set non-toolchain portion of runtime path of "/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/mrs_llcp_ros/MrsLlcpRos_LlcpNode" to ""
+[24.659s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/launch
+[24.660s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/launch/llcp_launch.py
+[24.660s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config
+[24.660s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config/private
+[24.660s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config/private/llcp.yaml
+[24.660s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/package_run_dependencies/mrs_llcp_ros
+[24.661s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/parent_prefix_path/mrs_llcp_ros
+[24.661s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/ament_prefix_path.sh
+[24.661s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/ament_prefix_path.dsv
+[24.662s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/path.sh
+[24.662s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/path.dsv
+[24.662s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.bash
+[24.663s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.sh
+[24.663s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.zsh
+[24.664s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.dsv
+[24.664s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.dsv
+[24.665s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/packages/mrs_llcp_ros
+[24.665s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/rclcpp_components/mrs_llcp_ros
+[24.665s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/export_mrs_llcp_rosExport.cmake
+[24.666s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/export_mrs_llcp_rosExport-noconfig.cmake
+[24.666s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_libraries-extras.cmake
+[24.667s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_targets-extras.cmake
+[24.667s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.667s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/mrs_llcp_rosConfig.cmake
+[24.668s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/mrs_llcp_rosConfig-version.cmake
+[24.668s] -- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.xml
+[24.671s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros

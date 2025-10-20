@@ -1,0 +1,3 @@
+[console_scripts]
+angle_visual = angle_visualition.angle_visual:main
+command_publisher = angle_visualition.command_publisher:main

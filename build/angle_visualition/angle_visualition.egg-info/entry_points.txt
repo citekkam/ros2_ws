@@ -1,0 +1,4 @@
+[console_scripts]
+angle_visual = angle_visualition.angle_visual:main
+command_publisher = angle_visualition.command_publisher:main
+control_service = angle_visualition.control_service:main

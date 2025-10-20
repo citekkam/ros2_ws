@@ -1,0 +1,180 @@
+[0.129s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.130s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x75047c323dd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75047cdbfaa0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75047cdbfaa0>>)
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.182s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kamil/Documents/bakalarka/ros2_ws'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/angle_visualition) by extension 'ros'
+[0.223s] DEBUG:colcon.colcon_core.package_identification:Package 'src/angle_visualition' with type 'ros.ament_python' and name 'angle_visualition'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/mrs_ros2_llcp) by extension 'ros'
+[0.225s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mrs_ros2_llcp' with type 'ros.ament_cmake' and name 'mrs_llcp_ros'
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'cmake_args' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'cmake_target' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'cmake_clean_cache' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'cmake_clean_first' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'cmake_force_configure' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'ament_cmake_args' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'angle_visualition' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'angle_visualition' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition', 'merge_install': False, 'path': '/home/kamil/Documents/bakalarka/ros2_ws/src/angle_visualition', 'symlink_install': True, 'test_result_base': None}
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'cmake_target' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'mrs_llcp_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'mrs_llcp_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros', 'merge_install': False, 'path': '/home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp', 'symlink_install': True, 'test_result_base': None}
+[0.255s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.257s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.257s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kamil/Documents/bakalarka/ros2_ws/src/angle_visualition' with build type 'ament_python'
+[0.257s] Level 1:colcon.colcon_core.shell:create_environment_hook('angle_visualition', 'ament_prefix_path')
+[0.260s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/hook/ament_prefix_path.ps1'
+[0.261s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/hook/ament_prefix_path.dsv'
+[0.262s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/hook/ament_prefix_path.sh'
+[0.263s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.263s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.264s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp' with build type 'ament_cmake'
+[0.265s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp'
+[0.265s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.265s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.515s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kamil/Documents/bakalarka/ros2_ws/src/angle_visualition'
+[0.516s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.516s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros
+[1.199s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/ament_index/resource_index/packages/angle_visualition
+[1.200s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/package.xml
+[1.200s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition/angle_visual
+[1.203s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build --no-deps symlink_data --force
+[1.781s] Level 1:colcon.colcon_core.shell:create_environment_hook('angle_visualition', 'pythonpath_develop')
+[1.781s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/share/angle_visualition/hook/pythonpath_develop.ps1'
+[1.782s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build --no-deps symlink_data --force
+[1.785s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/share/angle_visualition/hook/pythonpath_develop.dsv'
+[1.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/share/angle_visualition/hook/pythonpath_develop.sh'
+[1.790s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition' for CMake module files
+[1.790s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition' for CMake config files
+[1.791s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib'
+[1.792s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/bin'
+[1.792s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/pkgconfig/angle_visualition.pc'
+[1.792s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages'
+[1.792s] Level 1:colcon.colcon_core.shell:create_environment_hook('angle_visualition', 'pythonpath')
+[1.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/hook/pythonpath.ps1'
+[1.793s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/hook/pythonpath.dsv'
+[1.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/hook/pythonpath.sh'
+[1.795s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/bin'
+[1.795s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(angle_visualition)
+[1.795s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/package.ps1'
+[1.796s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/package.dsv'
+[1.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/package.sh'
+[1.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/package.bash'
+[1.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/angle_visualition/package.zsh'
+[1.800s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/share/colcon-core/packages/angle_visualition)
+[2.594s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros
+[2.595s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mrs_llcp_ros)
+[2.595s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros' for CMake module files
+[2.596s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros' for CMake config files
+[2.596s] Level 1:colcon.colcon_core.shell:create_environment_hook('mrs_llcp_ros', 'cmake_prefix_path')
+[2.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/hook/cmake_prefix_path.ps1'
+[2.597s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/hook/cmake_prefix_path.dsv'
+[2.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/hook/cmake_prefix_path.sh'
+[2.598s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib'
+[2.598s] Level 1:colcon.colcon_core.shell:create_environment_hook('mrs_llcp_ros', 'ld_library_path_lib')
+[2.598s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/hook/ld_library_path_lib.ps1'
+[2.598s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/hook/ld_library_path_lib.dsv'
+[2.599s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/hook/ld_library_path_lib.sh'
+[2.599s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/bin'
+[2.599s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/pkgconfig/mrs_llcp_ros.pc'
+[2.599s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/python3.12/site-packages'
+[2.600s] Level 1:colcon.colcon_core.environment:checking '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/bin'
+[2.600s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.ps1'
+[2.600s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.dsv'
+[2.601s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.sh'
+[2.601s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.bash'
+[2.602s] INFO:colcon.colcon_core.shell:Creating package script '/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.zsh'
+[2.602s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/colcon-core/packages/mrs_llcp_ros)
+[2.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[2.613s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.620s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.621s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.621s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.665s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.666s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kamil/Documents/bakalarka/ros2_ws/install/local_setup.ps1'
+[2.667s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kamil/Documents/bakalarka/ros2_ws/install/_local_setup_util_ps1.py'
+[2.668s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kamil/Documents/bakalarka/ros2_ws/install/setup.ps1'
+[2.669s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kamil/Documents/bakalarka/ros2_ws/install/local_setup.sh'
+[2.669s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kamil/Documents/bakalarka/ros2_ws/install/_local_setup_util_sh.py'
+[2.670s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kamil/Documents/bakalarka/ros2_ws/install/setup.sh'
+[2.671s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kamil/Documents/bakalarka/ros2_ws/install/local_setup.bash'
+[2.671s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kamil/Documents/bakalarka/ros2_ws/install/setup.bash'
+[2.672s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kamil/Documents/bakalarka/ros2_ws/install/local_setup.zsh'
+[2.672s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kamil/Documents/bakalarka/ros2_ws/install/setup.zsh'

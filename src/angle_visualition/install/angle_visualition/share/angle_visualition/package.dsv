@@ -1,0 +1,9 @@
+source;share/angle_visualition/hook/pythonpath.ps1
+source;share/angle_visualition/hook/pythonpath.dsv
+source;share/angle_visualition/hook/pythonpath.sh
+source;share/angle_visualition/hook/ament_prefix_path.ps1
+source;share/angle_visualition/hook/ament_prefix_path.dsv
+source;share/angle_visualition/hook/ament_prefix_path.sh
+source;../../build/angle_visualition/share/angle_visualition/hook/pythonpath_develop.ps1
+source;../../build/angle_visualition/share/angle_visualition/hook/pythonpath_develop.dsv
+source;../../build/angle_visualition/share/angle_visualition/hook/pythonpath_develop.sh

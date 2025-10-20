@@ -1,0 +1,35 @@
+[0.009s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/my_bringup': AMENT_PREFIX_PATH=/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition:/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros:/opt/ros/jazzy CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/my_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/my_bringup
+[0.096s] -- The C compiler identification is GNU 13.3.0
+[0.150s] -- The CXX compiler identification is GNU 13.3.0
+[0.171s] -- Detecting C compiler ABI info
+[0.270s] -- Detecting C compiler ABI info - done
+[0.275s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.276s] -- Detecting C compile features
+[0.276s] -- Detecting C compile features - done
+[0.287s] -- Detecting CXX compiler ABI info
+[0.394s] -- Detecting CXX compiler ABI info - done
+[0.403s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.403s] -- Detecting CXX compile features
+[0.404s] -- Detecting CXX compile features - done
+[0.408s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.512s] -- Found Python3: /home/kamil/miniconda3/bin/python3 (found version "3.13.5") found components: Interpreter 
+[0.578s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.623s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.623s]   By not providing "Findlaunch.cmake" in CMAKE_MODULE_PATH this project has
+[0.624s]   asked CMake to find a package configuration file provided by "launch", but
+[0.624s]   CMake did not find one.
+[0.624s] 
+[0.624s]   Could not find a package configuration file provided by "launch" with any
+[0.624s]   of the following names:
+[0.624s] 
+[0.624s]     launchConfig.cmake
+[0.624s]     launch-config.cmake
+[0.624s] 
+[0.624s]   Add the installation prefix of "launch" to CMAKE_PREFIX_PATH or set
+[0.624s]   "launch_DIR" to a directory containing one of the above files.  If "launch"
+[0.624s]   provides a separate development package or SDK, be sure it has been
+[0.625s]   installed.
+[0.625s] 
+[0.625s] [0m
+[0.625s] -- Configuring incomplete, errors occurred!
+[0.632s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/my_bringup' returned '1': AMENT_PREFIX_PATH=/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition:/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros:/opt/ros/jazzy CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/my_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/my_bringup

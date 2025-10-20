@@ -1,0 +1,20 @@
+[0.483s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros
+[0.521s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.866s] Traceback (most recent call last):
+[3.867s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py", line 21, in <module>
+[3.867s]     from ament_package.templates import get_environment_hook_template_path
+[3.867s] ModuleNotFoundError: No module named 'ament_package'
+[3.940s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_package_templates-extras.cmake:41 (message):
+[3.942s]   execute_process(/usr/bin/python3
+[3.942s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py
+[3.942s]   /home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros/ament_cmake_package_templates/templates.cmake)
+[3.942s]   returned error code 1
+[3.943s] Call Stack (most recent call first):
+[3.943s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[3.943s]   /opt/ros/jazzy/share/rclcpp/cmake/ament_cmake_export_include_directories-extras.cmake:8 (find_package)
+[3.943s]   /opt/ros/jazzy/share/rclcpp/cmake/rclcppConfig.cmake:41 (include)
+[3.943s]   CMakeLists.txt:55 (find_package)
+[3.943s] 
+[3.944s] [0m
+[3.944s] -- Configuring incomplete, errors occurred!
+[3.952s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kamil/Documents/bakalarka/ros2_ws/src/mrs_ros2_llcp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros

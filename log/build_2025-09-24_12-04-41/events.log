@@ -1,0 +1,299 @@
+[0.000000] (-) TimerEvent: {}
+[0.000238] (mrs_llcp_ros) JobQueued: {'identifier': 'mrs_llcp_ros', 'dependencies': OrderedDict()}
+[0.000335] (mrs_llcp_ros) JobStarted: {'identifier': 'mrs_llcp_ros'}
+[0.007591] (mrs_llcp_ros) JobProgress: {'identifier': 'mrs_llcp_ros', 'progress': 'cmake'}
+[0.046092] (mrs_llcp_ros) JobProgress: {'identifier': 'mrs_llcp_ros', 'progress': 'build'}
+[0.047443] (mrs_llcp_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros', '--', '-j12', '-l12'], 'cwd': '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'kamil', 'LC_TIME': 'cs_CZ.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/kamil', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'TERM_PROGRAM_VERSION': '1.104.0', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'cs_CZ.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '2116', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/kamil/miniconda3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'kamil', 'IGN_GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'kamil', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/kamil/miniconda3/bin:/home/kamil/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/kamil-Nitro-AN515-52:@/tmp/.ICE-unix/2080,unix/kamil-Nitro-AN515-52:/tmp/.ICE-unix/2080', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'cs_CZ.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/25a804a1_1405_4b49_86af_353c2d05cfb0', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'cs_CZ.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.OVVID3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5fdb1447e8.sock', 'GNOME_TERMINAL_SERVICE': ':1.180', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/kamil/miniconda3/bin/python', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'cs_CZ.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'cs_CZ.UTF-8', 'GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', '_CONDA_EXE': '/home/kamil/miniconda3/bin/conda', 'LC_IDENTIFICATION': 'cs_CZ.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/kamil/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'cs_CZ.UTF-8', 'CONDA_PREFIX': '/home/kamil/miniconda3', 'LC_PAPER': 'cs_CZ.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099519] (-) TimerEvent: {}
+[0.199863] (-) TimerEvent: {}
+[0.300399] (-) TimerEvent: {}
+[0.357132] (mrs_llcp_ros) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/MrsLlcpRos_LlcpNode.dir/src/llcp_ros.cpp.o\x1b[0m\n'}
+[0.400635] (-) TimerEvent: {}
+[0.477578] (mrs_llcp_ros) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/MrsLlcpRos_Llcp.dir/src/llcp_ros.cpp.o\x1b[0m\n'}
+[0.500710] (-) TimerEvent: {}
+[0.601035] (-) TimerEvent: {}
+[0.701306] (-) TimerEvent: {}
+[0.801695] (-) TimerEvent: {}
+[0.902236] (-) TimerEvent: {}
+[1.002595] (-) TimerEvent: {}
+[1.103247] (-) TimerEvent: {}
+[1.203854] (-) TimerEvent: {}
+[1.304397] (-) TimerEvent: {}
+[1.405073] (-) TimerEvent: {}
+[1.505658] (-) TimerEvent: {}
+[1.619115] (-) TimerEvent: {}
+[1.719840] (-) TimerEvent: {}
+[1.820299] (-) TimerEvent: {}
+[1.920875] (-) TimerEvent: {}
+[2.021188] (-) TimerEvent: {}
+[2.121500] (-) TimerEvent: {}
+[2.221917] (-) TimerEvent: {}
+[2.322367] (-) TimerEvent: {}
+[2.422821] (-) TimerEvent: {}
+[2.523117] (-) TimerEvent: {}
+[2.623414] (-) TimerEvent: {}
+[2.723706] (-) TimerEvent: {}
+[2.824288] (-) TimerEvent: {}
+[2.924871] (-) TimerEvent: {}
+[3.025457] (-) TimerEvent: {}
+[3.125986] (-) TimerEvent: {}
+[3.226451] (-) TimerEvent: {}
+[3.326776] (-) TimerEvent: {}
+[3.427364] (-) TimerEvent: {}
+[3.527992] (-) TimerEvent: {}
+[3.628442] (-) TimerEvent: {}
+[3.728650] (-) TimerEvent: {}
+[3.828952] (-) TimerEvent: {}
+[3.929436] (-) TimerEvent: {}
+[4.029766] (-) TimerEvent: {}
+[4.130184] (-) TimerEvent: {}
+[4.230425] (-) TimerEvent: {}
+[4.330740] (-) TimerEvent: {}
+[4.431028] (-) TimerEvent: {}
+[4.531367] (-) TimerEvent: {}
+[4.631706] (-) TimerEvent: {}
+[4.732271] (-) TimerEvent: {}
+[4.832620] (-) TimerEvent: {}
+[4.932935] (-) TimerEvent: {}
+[5.033198] (-) TimerEvent: {}
+[5.133666] (-) TimerEvent: {}
+[5.234314] (-) TimerEvent: {}
+[5.334849] (-) TimerEvent: {}
+[5.435313] (-) TimerEvent: {}
+[5.535924] (-) TimerEvent: {}
+[5.636520] (-) TimerEvent: {}
+[5.736881] (-) TimerEvent: {}
+[5.837521] (-) TimerEvent: {}
+[5.938114] (-) TimerEvent: {}
+[6.038372] (-) TimerEvent: {}
+[6.138676] (-) TimerEvent: {}
+[6.238950] (-) TimerEvent: {}
+[6.339202] (-) TimerEvent: {}
+[6.439489] (-) TimerEvent: {}
+[6.539755] (-) TimerEvent: {}
+[6.640027] (-) TimerEvent: {}
+[6.740325] (-) TimerEvent: {}
+[6.840603] (-) TimerEvent: {}
+[6.940892] (-) TimerEvent: {}
+[7.041162] (-) TimerEvent: {}
+[7.141448] (-) TimerEvent: {}
+[7.241762] (-) TimerEvent: {}
+[7.342047] (-) TimerEvent: {}
+[7.442335] (-) TimerEvent: {}
+[7.542718] (-) TimerEvent: {}
+[7.642983] (-) TimerEvent: {}
+[7.743268] (-) TimerEvent: {}
+[7.843545] (-) TimerEvent: {}
+[7.943789] (-) TimerEvent: {}
+[8.044037] (-) TimerEvent: {}
+[8.144617] (-) TimerEvent: {}
+[8.244905] (-) TimerEvent: {}
+[8.345127] (-) TimerEvent: {}
+[8.445368] (-) TimerEvent: {}
+[8.545706] (-) TimerEvent: {}
+[8.645937] (-) TimerEvent: {}
+[8.746220] (-) TimerEvent: {}
+[8.846463] (-) TimerEvent: {}
+[8.946741] (-) TimerEvent: {}
+[9.047035] (-) TimerEvent: {}
+[9.147311] (-) TimerEvent: {}
+[9.247580] (-) TimerEvent: {}
+[9.347849] (-) TimerEvent: {}
+[9.448112] (-) TimerEvent: {}
+[9.548385] (-) TimerEvent: {}
+[9.648661] (-) TimerEvent: {}
+[9.748947] (-) TimerEvent: {}
+[9.849663] (-) TimerEvent: {}
+[9.949937] (-) TimerEvent: {}
+[10.050218] (-) TimerEvent: {}
+[10.150510] (-) TimerEvent: {}
+[10.250777] (-) TimerEvent: {}
+[10.351059] (-) TimerEvent: {}
+[10.451332] (-) TimerEvent: {}
+[10.551613] (-) TimerEvent: {}
+[10.651887] (-) TimerEvent: {}
+[10.752162] (-) TimerEvent: {}
+[10.852451] (-) TimerEvent: {}
+[10.952727] (-) TimerEvent: {}
+[11.053010] (-) TimerEvent: {}
+[11.153290] (-) TimerEvent: {}
+[11.253498] (-) TimerEvent: {}
+[11.353721] (-) TimerEvent: {}
+[11.453974] (-) TimerEvent: {}
+[11.554198] (-) TimerEvent: {}
+[11.654463] (-) TimerEvent: {}
+[11.754719] (-) TimerEvent: {}
+[11.855059] (-) TimerEvent: {}
+[11.955382] (-) TimerEvent: {}
+[12.055652] (-) TimerEvent: {}
+[12.155907] (-) TimerEvent: {}
+[12.256171] (-) TimerEvent: {}
+[12.356431] (-) TimerEvent: {}
+[12.456668] (-) TimerEvent: {}
+[12.556968] (-) TimerEvent: {}
+[12.657202] (-) TimerEvent: {}
+[12.757482] (-) TimerEvent: {}
+[12.857903] (-) TimerEvent: {}
+[12.958258] (-) TimerEvent: {}
+[13.058762] (-) TimerEvent: {}
+[13.159161] (-) TimerEvent: {}
+[13.259440] (-) TimerEvent: {}
+[13.359651] (-) TimerEvent: {}
+[13.459876] (-) TimerEvent: {}
+[13.560115] (-) TimerEvent: {}
+[13.660362] (-) TimerEvent: {}
+[13.760577] (-) TimerEvent: {}
+[13.860818] (-) TimerEvent: {}
+[13.961067] (-) TimerEvent: {}
+[14.061315] (-) TimerEvent: {}
+[14.161574] (-) TimerEvent: {}
+[14.261805] (-) TimerEvent: {}
+[14.362046] (-) TimerEvent: {}
+[14.462260] (-) TimerEvent: {}
+[14.562511] (-) TimerEvent: {}
+[14.662761] (-) TimerEvent: {}
+[14.763005] (-) TimerEvent: {}
+[14.863246] (-) TimerEvent: {}
+[14.963511] (-) TimerEvent: {}
+[15.063831] (-) TimerEvent: {}
+[15.164108] (-) TimerEvent: {}
+[15.264387] (-) TimerEvent: {}
+[15.364618] (-) TimerEvent: {}
+[15.464873] (-) TimerEvent: {}
+[15.565135] (-) TimerEvent: {}
+[15.665376] (-) TimerEvent: {}
+[15.765625] (-) TimerEvent: {}
+[15.865868] (-) TimerEvent: {}
+[15.966103] (-) TimerEvent: {}
+[16.066362] (-) TimerEvent: {}
+[16.166582] (-) TimerEvent: {}
+[16.266787] (-) TimerEvent: {}
+[16.367001] (-) TimerEvent: {}
+[16.467223] (-) TimerEvent: {}
+[16.567474] (-) TimerEvent: {}
+[16.667687] (-) TimerEvent: {}
+[16.768058] (-) TimerEvent: {}
+[16.868558] (-) TimerEvent: {}
+[16.969145] (-) TimerEvent: {}
+[17.069776] (-) TimerEvent: {}
+[17.170370] (-) TimerEvent: {}
+[17.270953] (-) TimerEvent: {}
+[17.371502] (-) TimerEvent: {}
+[17.472015] (-) TimerEvent: {}
+[17.572591] (-) TimerEvent: {}
+[17.673106] (-) TimerEvent: {}
+[17.773620] (-) TimerEvent: {}
+[17.873931] (-) TimerEvent: {}
+[17.974370] (-) TimerEvent: {}
+[18.074916] (-) TimerEvent: {}
+[18.175347] (-) TimerEvent: {}
+[18.275655] (-) TimerEvent: {}
+[18.376168] (-) TimerEvent: {}
+[18.476659] (-) TimerEvent: {}
+[18.576957] (-) TimerEvent: {}
+[18.677215] (-) TimerEvent: {}
+[18.777458] (-) TimerEvent: {}
+[18.877719] (-) TimerEvent: {}
+[18.977990] (-) TimerEvent: {}
+[19.078295] (-) TimerEvent: {}
+[19.090128] (mrs_llcp_ros) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX executable MrsLlcpRos_LlcpNode\x1b[0m\n'}
+[19.124482] (mrs_llcp_ros) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX shared library libMrsLlcpRos_Llcp.so\x1b[0m\n'}
+[19.178508] (-) TimerEvent: {}
+[19.279568] (-) TimerEvent: {}
+[19.380144] (-) TimerEvent: {}
+[19.480782] (-) TimerEvent: {}
+[19.581330] (-) TimerEvent: {}
+[19.681862] (-) TimerEvent: {}
+[19.782305] (-) TimerEvent: {}
+[19.882999] (-) TimerEvent: {}
+[19.984043] (-) TimerEvent: {}
+[20.095236] (-) TimerEvent: {}
+[20.195577] (-) TimerEvent: {}
+[20.299816] (-) TimerEvent: {}
+[20.400519] (-) TimerEvent: {}
+[20.500977] (-) TimerEvent: {}
+[20.601521] (-) TimerEvent: {}
+[20.702078] (-) TimerEvent: {}
+[20.802678] (-) TimerEvent: {}
+[20.903304] (-) TimerEvent: {}
+[21.003918] (-) TimerEvent: {}
+[21.104477] (-) TimerEvent: {}
+[21.205029] (-) TimerEvent: {}
+[21.305796] (-) TimerEvent: {}
+[21.406556] (-) TimerEvent: {}
+[21.507891] (-) TimerEvent: {}
+[21.608726] (-) TimerEvent: {}
+[21.709357] (-) TimerEvent: {}
+[21.809976] (-) TimerEvent: {}
+[21.910578] (-) TimerEvent: {}
+[22.011122] (-) TimerEvent: {}
+[22.111787] (-) TimerEvent: {}
+[22.212493] (-) TimerEvent: {}
+[22.313109] (-) TimerEvent: {}
+[22.413779] (-) TimerEvent: {}
+[22.514369] (-) TimerEvent: {}
+[22.614987] (-) TimerEvent: {}
+[22.715608] (-) TimerEvent: {}
+[22.816243] (-) TimerEvent: {}
+[22.916711] (-) TimerEvent: {}
+[23.017275] (-) TimerEvent: {}
+[23.117712] (-) TimerEvent: {}
+[23.218352] (-) TimerEvent: {}
+[23.318770] (-) TimerEvent: {}
+[23.419380] (-) TimerEvent: {}
+[23.520033] (-) TimerEvent: {}
+[23.620666] (-) TimerEvent: {}
+[23.721271] (-) TimerEvent: {}
+[23.821937] (-) TimerEvent: {}
+[23.922496] (-) TimerEvent: {}
+[24.023009] (-) TimerEvent: {}
+[24.123509] (-) TimerEvent: {}
+[24.223787] (-) TimerEvent: {}
+[24.324186] (-) TimerEvent: {}
+[24.424698] (-) TimerEvent: {}
+[24.524950] (-) TimerEvent: {}
+[24.537146] (mrs_llcp_ros) StdoutLine: {'line': b'[ 71%] Built target MrsLlcpRos_Llcp\n'}
+[24.625084] (-) TimerEvent: {}
+[24.659779] (mrs_llcp_ros) StdoutLine: {'line': b'[100%] Built target MrsLlcpRos_LlcpNode\n'}
+[24.725317] (-) TimerEvent: {}
+[24.734436] (mrs_llcp_ros) CommandEnded: {'returncode': 0}
+[24.736894] (mrs_llcp_ros) JobProgress: {'identifier': 'mrs_llcp_ros', 'progress': 'install'}
+[24.757906] (mrs_llcp_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros'], 'cwd': '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'kamil', 'LC_TIME': 'cs_CZ.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/kamil', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'TERM_PROGRAM_VERSION': '1.104.0', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'cs_CZ.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '2116', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/kamil/miniconda3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'kamil', 'IGN_GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'kamil', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/kamil/miniconda3/bin:/home/kamil/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/kamil-Nitro-AN515-52:@/tmp/.ICE-unix/2080,unix/kamil-Nitro-AN515-52:/tmp/.ICE-unix/2080', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'cs_CZ.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/25a804a1_1405_4b49_86af_353c2d05cfb0', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'cs_CZ.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.OVVID3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5fdb1447e8.sock', 'GNOME_TERMINAL_SERVICE': ':1.180', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/kamil/miniconda3/bin/python', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'cs_CZ.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'CONDA_DEFAULT_ENV': 'base', 'LC_MEASUREMENT': 'cs_CZ.UTF-8', 'GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', '_CONDA_EXE': '/home/kamil/miniconda3/bin/conda', 'LC_IDENTIFICATION': 'cs_CZ.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/kamil/Documents/bakalarka/ros2_ws/build/mrs_llcp_ros', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/kamil/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'cs_CZ.UTF-8', 'CONDA_PREFIX': '/home/kamil/miniconda3', 'LC_PAPER': 'cs_CZ.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[24.769361] (mrs_llcp_ros) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.769761] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/library_path.sh\n'}
+[24.769887] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/library_path.dsv\n'}
+[24.769974] (mrs_llcp_ros) StdoutLine: {'line': b'-- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/libMrsLlcpRos_Llcp.so\n'}
+[24.776530] (mrs_llcp_ros) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/libMrsLlcpRos_Llcp.so" to ""\n'}
+[24.776838] (mrs_llcp_ros) StdoutLine: {'line': b'-- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/mrs_llcp_ros/MrsLlcpRos_LlcpNode\n'}
+[24.782428] (mrs_llcp_ros) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/lib/mrs_llcp_ros/MrsLlcpRos_LlcpNode" to ""\n'}
+[24.782668] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/launch\n'}
+[24.782904] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/launch/llcp_launch.py\n'}
+[24.783194] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config\n'}
+[24.783378] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config/private\n'}
+[24.783519] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/config/private/llcp.yaml\n'}
+[24.783637] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/package_run_dependencies/mrs_llcp_ros\n'}
+[24.783719] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/parent_prefix_path/mrs_llcp_ros\n'}
+[24.783877] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/ament_prefix_path.sh\n'}
+[24.784050] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/ament_prefix_path.dsv\n'}
+[24.784233] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/path.sh\n'}
+[24.784312] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/environment/path.dsv\n'}
+[24.784389] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.bash\n'}
+[24.784476] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.sh\n'}
+[24.784554] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.zsh\n'}
+[24.784629] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/local_setup.dsv\n'}
+[24.784711] (mrs_llcp_ros) StdoutLine: {'line': b'-- Installing: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.dsv\n'}
+[24.784787] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/packages/mrs_llcp_ros\n'}
+[24.784861] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/ament_index/resource_index/rclcpp_components/mrs_llcp_ros\n'}
+[24.784940] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/export_mrs_llcp_rosExport.cmake\n'}
+[24.785015] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/export_mrs_llcp_rosExport-noconfig.cmake\n'}
+[24.785090] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[24.785164] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[24.785237] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[24.785311] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/mrs_llcp_rosConfig.cmake\n'}
+[24.785457] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/cmake/mrs_llcp_rosConfig-version.cmake\n'}
+[24.785556] (mrs_llcp_ros) StdoutLine: {'line': b'-- Up-to-date: /home/kamil/Documents/bakalarka/ros2_ws/install/mrs_llcp_ros/share/mrs_llcp_ros/package.xml\n'}
+[24.786041] (mrs_llcp_ros) CommandEnded: {'returncode': 0}
+[24.825554] (-) TimerEvent: {}
+[24.925890] (-) TimerEvent: {}
+[24.975115] (mrs_llcp_ros) JobEnded: {'identifier': 'mrs_llcp_ros', 'rc': 0}
+[24.976575] (-) EventReactorShutdown: {}

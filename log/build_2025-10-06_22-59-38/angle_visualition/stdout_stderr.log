@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing angle_visualition.egg-info/PKG-INFO
+writing dependency_links to angle_visualition.egg-info/dependency_links.txt
+writing entry points to angle_visualition.egg-info/entry_points.txt
+writing requirements to angle_visualition.egg-info/requires.txt
+writing top-level names to angle_visualition.egg-info/top_level.txt
+reading manifest file 'angle_visualition.egg-info/SOURCES.txt'
+writing manifest file 'angle_visualition.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle-visualition.egg-link (link to .)
+Installing angle_visual script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+Installing command_publisher script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+
+Installed /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition
+running symlink_data

@@ -1,0 +1,4 @@
+PLUGIN;lib/libMrsLlcpRos_Llcp.so
+MrsLlcpRos;lib/libMrsLlcpRos_Llcp.so
+EXECUTABLE;lib/libMrsLlcpRos_Llcp.so
+mrs_llcp_node;lib/libMrsLlcpRos_Llcp.so

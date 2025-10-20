@@ -1,0 +1,13 @@
+{
+
+   // enables 
+   "clangd.path": "/usr/bin/clangd-18", 
+   "clangd.arguments": [ 
+        "--background-index", 
+        "--compile-commands-dir= ./build" ],
+    
+   
+    "files.associations": {
+        "ratio": "cpp"
+    }
+}

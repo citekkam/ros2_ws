@@ -1,0 +1,19 @@
+[0.650s] Invoking command in '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build --no-deps symlink_data
+[0.846s] running develop
+[0.965s] running egg_info
+[0.974s] writing angle_visualition.egg-info/PKG-INFO
+[0.974s] writing dependency_links to angle_visualition.egg-info/dependency_links.txt
+[0.975s] writing entry points to angle_visualition.egg-info/entry_points.txt
+[0.975s] writing requirements to angle_visualition.egg-info/requires.txt
+[0.975s] writing top-level names to angle_visualition.egg-info/top_level.txt
+[0.996s] reading manifest file 'angle_visualition.egg-info/SOURCES.txt'
+[0.996s] writing manifest file 'angle_visualition.egg-info/SOURCES.txt'
+[1.006s] running build_ext
+[1.007s] Creating /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages/angle-visualition.egg-link (link to .)
+[1.008s] Installing angle_visual script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+[1.009s] Installing command_publisher script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+[1.009s] Installing control_service script to /home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/angle_visualition
+[1.010s] 
+[1.010s] Installed /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition
+[1.010s] running symlink_data
+[1.037s] Invoked command in '/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kamil/Documents/bakalarka/ros2_ws/install/angle_visualition/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kamil/Documents/bakalarka/ros2_ws/build/angle_visualition/build --no-deps symlink_data
